@@ -3,20 +3,10 @@ class Employee:
         self.emp_id = emp_id
         self.name = name
         self.salary = salary
+    def display(self):
+        print("ID:", self.emp_id)
+        print("Name:", self.name)
+        print("Salary: ₹", self.salary)
 
-    def display_details(self):
-        print(f"Employee ID: {self.emp_id}")
-        print(f"Employee Name: {self.name}")
-        print(f"Employee Salary: ₹{self.salary:.2f}")
-def main():
-    print("Enter employee details:")
-    emp_id = input("Employee ID: ")
-    name = input("Employee Name: ")
-    salary = float(input("Employee Salary: ₹"))
-
-    emp = Employee(emp_id, name, salary)
-    print("\nEmployee Information:")
-    emp.display_details()
-
-if __name__ == "__main__":
-    main()
+emp = Employee("E101", "Ravi", 50000)
+emp.display()
